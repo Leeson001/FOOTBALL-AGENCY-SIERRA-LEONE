@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Agency - Home</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial; }
+        body { background: #f5f5f5; color: #333; }
+        header { background: #2c3e50; color: white; padding: 1rem; }
+        .header-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #3498db; }
+        nav ul { list-style: none; display: flex; }
+        nav ul li { margin-left: 1rem; }
+        nav ul li a { color: white; text-decoration: none; padding: 0.5rem; }
+        nav ul li a:hover { background: #3498db; border-radius: 4px; }
+        main { max-width: 1200px; margin: 2rem auto; padding: 1rem; }
+        .hero { background: #3498db; color: white; padding: 3rem; text-align: center; border-radius: 10px; margin-bottom: 2rem; }
+        .hero h1 { margin-bottom: 1rem; }
+        .btn { display: inline-block; background: #e74c3c; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 1rem; }
+        .section { background: white; padding: 2rem; margin-bottom: 2rem; border-radius: 8px; }
+        .section h2 { color: #2c3e50; margin-bottom: 1rem; border-bottom: 2px solid #3498db; padding-bottom: 0.5rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 1rem; }
+        .card { background: #ecf0f1; padding: 1.5rem; border-radius: 8px; text-align: center; }
+        .player-photo { width: 100px; height: 100px; background: #3498db; margin: 0 auto 1rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; }
+        footer { background: #2c3e50; color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">⚽ Football Agency SL</div>
+            <nav>
+                <ul>
+                    <li><a href="./HOME PAGE.html">🏠 Home</a></li>
+                    <li><a href="./PLAYER PAGE.html">👥 Players</a></li>
+                    <li><a href="./MATCHES PAGE.html">📅 Matches</a></li>
+                    <li><a href="./ABOUT PAGE.html">ℹ️ About</a></li>
+                    <li><a href="./CONTACT PAGE.html">📞 Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to Football Agency Sierra Leone</h1>
+            <p>Connecting Sierra Leonean talent with global opportunities</p>
+            <a href="players.html" class="btn">View Our Players</a>
+        </section>
+
+        <section class="section">
+            <h2>Latest News</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>New Player Signing</h3>
+                    <p>We've signed a promising young striker from Freetown.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+                <div class="card">
+                    <h3>Upcoming Trials</h3>
+                    <p>Youth trials scheduled for next month. Register now!</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Featured Players</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="c:\Users\DELL\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\AAE7AFDCAB4AE220B1891085EEF4B38F795066BB\transfers\2025-46\WhatsApp Image 2025-11-15 at 4.42.53 AM.jpeg" width="150" alt="picture">
+                    <h3>Musa Tombo Kamara</h3>
+                    <p>Striker | Bo Rangers</p>
+                </div>
+                <div class="card">
+                    <img src="c:\Users\DELL\OneDrive\Desktop\2025-11-14 at 1.28.04 PM (1).jpeg" width="150" alt="picture">
+                    <h3>Mohamed Bangura</h3>
+                    <p>Midfielder | FC Kallon</p>
+                </div>
+                <div class="card">
+                    <img src="c:\Users\DELL\OneDrive\Desktop\Alpha Usman Jalloh2025-11-14 at 1.28.04 PM (3).jpeg" width="150" alt="picture">
+                    <h3>Alpha Usman Jalloh</h3>
+                    <p>Defender | East End Lions</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Football Agency Sierra Leone. All rights reserved.</p>
+        <p>📍 15 Wilkinson Road, Freetown, Sierra Leone</p>
+    </footer>
+</body>
+</html>

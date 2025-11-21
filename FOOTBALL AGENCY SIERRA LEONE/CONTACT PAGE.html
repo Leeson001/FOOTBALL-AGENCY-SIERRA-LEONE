@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Football Agency</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial; }
+        body { background: #f5f5f5; color: #333; }
+        header { background: #2c3e50; color: white; padding: 1rem; }
+        .header-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #3498db; }
+        nav ul { list-style: none; display: flex; }
+        nav ul li { margin-left: 1rem; }
+        nav ul li a { color: white; text-decoration: none; padding: 0.5rem; }
+        nav ul li a:hover { background: #3498db; border-radius: 4px; }
+        main { max-width: 1200px; margin: 2rem auto; padding: 1rem; }
+        .hero { background: #3498db; color: white; padding: 3rem; text-align: center; border-radius: 10px; margin-bottom: 2rem; }
+        .hero h1 { margin-bottom: 1rem; }
+        .btn { display: inline-block; background: #e74c3c; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 1rem; border: none; cursor: pointer; }
+        .section { background: white; padding: 2rem; margin-bottom: 2rem; border-radius: 8px; }
+        .section h2 { color: #2c3e50; margin-bottom: 1rem; border-bottom: 2px solid #3498db; padding-bottom: 0.5rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 1rem; }
+        .card { background: #ecf0f1; padding: 1.5rem; border-radius: 8px; text-align: center; }
+        .contact-form { max-width: 600px; margin: 0 auto; }
+        .form-group { margin-bottom: 1rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: bold; }
+        .form-group input, .form-group textarea { width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 4px; }
+        .form-group textarea { height: 150px; }
+        footer { background: #2c3e50; color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+             <a href="./HOME PAGE.html"><div class="logo">⚽ Football Agency SL</div></a>
+            <nav>
+                <ul>
+                    <li><a href="./HOME PAGE.html">🏠 Home</a></li>
+                    <li><a href="./PLAYER PAGE.html">👥 Players</a></li>
+                    <li><a href="./MATCHES PAGE.html">📅 Matches</a></li>
+                    <li><a href="./ABOUT PAGE.html">ℹ️ About</a></li>
+                    <li><a href="./CONTACT PAGE.html">📞 Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Contact Us</h1>
+            <p>Get in touch with our team</p>
+        </section>
+
+        <section class="section">
+            <h2>Send a Message</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" placeholder="Type your message here"></textarea>
+                </div>
+                <button type="button" class="btn">Send Message</button>
+            </form>
+        </section>
+
+        <section class="section">
+            <h2>Contact Information</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>🏢 Address</h3>
+                    <p>15 Wilkinson Road</p>
+                    <p>Freetown, Sierra Leone</p>
+                </div>
+                <div class="card">
+                    <h3>📞 Phone</h3>
+                    <p>+232 76 123 456</p>
+                    <p>+232 33 987 654</p>
+                </div>
+                <div class="card">
+                    <h3>📧 Email</h3>
+                    <p>info@footballagency.sl</p>
+                    <p>agents@footballagency.sl</p>
+                </div>
+                <div class="card">
+                    <h3>🕒 Hours</h3>
+                    <p>Mon-Fri: 9AM-5PM</p>
+                    <p>Sat: 10AM-2PM</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Football Agency Sierra Leone. All rights reserved.</p>
+        <p>📍 15 Wilkinson Road, Freetown, Sierra Leone</p>
+    </footer>
+</body>
+</html>
